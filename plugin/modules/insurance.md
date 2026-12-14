@@ -42,7 +42,6 @@
   resolves its anchor inside each pass and keys its condition to a
   DELTA from a baseline taken when it began, the baseline shown at
   arming — a condition read off cumulative state fires instantly
-  on what predates the wait. A spent timer is retired by PID or a
-  literal match, never an unescaped pattern. On a session lane, a
+  on what predates the wait. On a session lane, a
   one-shot idle subscription armed at the driving send catches a
   stopped peer in seconds; it never replaces the timer.
