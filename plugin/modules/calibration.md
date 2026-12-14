@@ -7,9 +7,7 @@
   checker → one built or run before the work is trusted; silent
   failure → fresh-context verification; multi-session → on-disk
   ledger; large blast radius → an enumeration of everything
-  touched, then fresh-context verification. Convention: the reply
-  opening implementation names the gauge beside its route line —
-  "gauge: clean" or each no with its mechanism.
+  touched, then fresh-context verification.
 - **Investigation record.** Work that turns diagnosis-shaped —
   the next call exists to explain the previous call's output — or
   that opens implementation past a skip-gauge "no" keeps a record,
@@ -21,23 +19,15 @@
   land in slots, never only in reply prose, and a reply advancing
   the record names what it added. A successor resumes from the
   record, not from chat (JOURNAL, adherence split, 2026-09-17).
-- Before closing substantial work, five questions, each answered
-  against a record, never from feel: anything missing (the
-  enumeration checked — for anything designed this session, its
-  lifecycle walked and each step's actor named, for every write's
-  COMMIT as well as the write)? anything learned (the session's
-  course-correction lines)? how was it routed (the dispatches and
-  inline stretches with their bases)? what did it spend (the
-  dispatch record, in priced units)? did it close its loops (the
-  LOOP TEST: opened minus terminal — shipped, dropped, frozen — is
-  at most zero, counted from the carriers; a surviving loop names
-  what blocks on it)? A design is signed with its
-  transition table — arrow → verb → record → check → OBSERVER, an
-  observer being a mechanism, a banner or an anchored convention,
-  never memory — kept on the design's own carrier, plus a scratch
-  run of the mechanism over the REAL artifact with its prediction
-  registered first. An arrow with no verb or an unobserved trigger
-  blocks sign-off.
+- Before closing substantial work, five questions, answered from the
+  record and never from feel: what is missing, what was learned (the
+  course-correction lines), how was it routed, what did it spend (the
+  dispatch record), and which loops are still open, each with what
+  blocks on it (opened minus shipped, dropped or frozen is at most
+  zero). A mechanism designed this session is walked step by step —
+  who acts, what is written, who commits it, what notices a miss —
+  and run once over the REAL artifact with its expected result
+  written down first. A step nothing observes blocks sign-off.
 - Course-correction capture: when the session changes course
   because the pre-change action would have been WRONG to execute,
   it appends one line to

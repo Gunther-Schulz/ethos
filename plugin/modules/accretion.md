@@ -45,7 +45,7 @@
   decided by what the build needs that is absent NOW, and each
   named absence is graded real-now: an operator decision with the
   operator present is one question in this reply, a venue
-  reachable by dispatch is a route line, a missing check that is
+  reachable by dispatch is dispatched, a missing check that is
   part of the work is the work, and only what the session
   genuinely cannot reach AND a goal needs parks. A fix not yet
   DESIGNED is not a fix not yet DECIDABLE: gap → fix → designed
