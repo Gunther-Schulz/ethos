@@ -218,12 +218,13 @@ conclusions always take a carrier (two exits).
   happened TWICE, both occurrences named, and it names the live text
   it replaces. The first occurrence goes to the course-correction
   carrier, whose line carries the class so that the second is
-  recognised; nothing else is written for it. EXCEPTION: harm that is
-  irreversible or leaves the operator's sphere is admitted at its
-  first occurrence. Outside the rule, at any time: cutting or
-  shortening, correcting a fact or a binding that is wrong, and
-  recording an operator decision. A candidate is settled when it
-  arises: admitted, or declined on its ground — already covered, one
+  recognised; no rule text is written for it (a fix, a test or a hook
+  is not rule text). EXCEPTION: harm that is irreversible or leaves
+  the operator's sphere is admitted at its first occurrence. Outside
+  the rule, at any time: cutting or shortening, correcting a fact or
+  a binding that is wrong, and recording what the operator decides or
+  corrects, as they said it. A candidate is settled when it arises:
+  admitted, or declined on its ground — already covered, one
   occurrence, or the wrong truth level.
 - **Neighbor-collision check:** every mint or amendment — vetted or
   build-first — reads its home section's neighbors and tests for

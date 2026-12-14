@@ -90,9 +90,6 @@
   computable predicate with near-zero false fires; the judgment
   remainder stays prose, rendered as a visible form where an event
   carries its moment. (2) At which level is a prose lesson true —
-  task, project, every project? A new rule takes a second occurrence
-  of its failure class and names the text it replaces; irreversible
-  or outward harm is admitted at the first. Until then the
-  course-correction line is the whole record. A rule that was read
-  and did not fire gets a mechanism or nothing, never more words.
-  Corpus admission and re-admission: the maintenance doctrine.
+  task, project, every project? A new rule waits for a second
+  occurrence and replaces a line, except for irreversible or outward
+  harm (maintenance doctrine, Admission).

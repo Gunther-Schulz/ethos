@@ -1,11 +1,10 @@
 ## Per-project accretion — conventions
 
-- Before working in a project, its CLAUDE.md discipline sections,
-  the ledger tail and the ready items are read (the session-start
-  hook injects the latter two where deployed). What the
-  operator decides is recorded at once. A correction becomes a
-  general rule in the project CLAUDE.md on the same terms as any
-  rule (Calibration, after an incident).
+- Before working in a project, its CLAUDE.md discipline sections, the
+  ledger tail and the ready items are read (the session-start hook
+  injects the latter two where deployed). What the operator decides
+  or corrects is recorded at once, as they said it; anything wider is
+  a new rule.
 - On a direct conflict between a project convention and a global
   one, the project convention wins in that project.
 - **File roles** — defaults a repo departs from only by a
