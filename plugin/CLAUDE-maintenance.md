@@ -52,8 +52,8 @@ Four layers, one responsibility each:
 4. **The operational corpus** (membership: Edit discipline,
    Corpus-wide amendment audit) — the layer sessions load (the root
    and its enabled modules always, the skills on demand: dispatch
-   hook-demanded at dispatch, executor named first in briefs to
-   cheaper tiers); product of (1)–(3).
+   hook-demanded at dispatch, executor in briefs that run a
+   devbook); product of (1)–(3).
 
 Each layer is amended at its own home; an authoring lesson minted
 at the wrong layer is the truth-level failure (Calibration),
