@@ -86,12 +86,13 @@
 - After an incident — anything shipped and found wrong — two
   questions in order. (1) Can the lesson be a test, a hook or an
   alarm? Its strongest form is the pit of success: the mechanism
-  defaults what the duty would have asked for. The mechanism bar
-  is a computable predicate with near-zero false fires; the
-  judgment remainder stays prose, rendered as a visible form where
-  an event carries its moment. (2) At which level is a prose
-  lesson true — task, project, every project? A mint question is
-  settled when it arises, and a decline names its ground: a
-  duplicate home, no incident, or the wrong truth level — never
-  evidence operation has yet to produce. Corpus admission and
-  re-admission: the maintenance doctrine.
+  defaults what the duty would have asked for. The mechanism bar is a
+  computable predicate with near-zero false fires; the judgment
+  remainder stays prose, rendered as a visible form where an event
+  carries its moment. (2) At which level is a prose lesson true —
+  task, project, every project? A new rule takes a second occurrence
+  of its failure class and names the text it replaces; irreversible
+  or outward harm is admitted at the first. Until then the
+  course-correction line is the whole record. A rule that was read
+  and did not fire gets a mechanism or nothing, never more words.
+  Corpus admission and re-admission: the maintenance doctrine.

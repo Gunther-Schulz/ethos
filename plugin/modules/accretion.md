@@ -2,9 +2,10 @@
 
 - Before working in a project, its CLAUDE.md discipline sections,
   the ledger tail and the ready items are read (the session-start
-  hook injects the latter two where deployed). An operator
-  correction that generalizes is minted into the project
-  CLAUDE.md as the general rule, not just the fix.
+  hook injects the latter two where deployed). What the
+  operator decides is recorded at once. A correction becomes a
+  general rule in the project CLAUDE.md on the same terms as any
+  rule (Calibration, after an incident).
 - On a direct conflict between a project convention and a global
   one, the project convention wins in that project.
 - **File roles** — defaults a repo departs from only by a

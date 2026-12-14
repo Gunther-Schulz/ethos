@@ -124,14 +124,11 @@ conclusions always take a carrier (two exits).
   Re-admission). Full rule: skill-craft (stack layer 2).
 - **Failure triage before any mint:** classify the failure — gap
   (nothing covers it) / unloaded (existed, wasn't read) /
-  loaded-but-inert (read, didn't fire). Only a gap justifies new
-  content; unloaded → fix loading; inert → derive the mechanism of
-  the non-firing BEFORE any verdict (what did the rule's trigger
-  read as, that the incident escaped it?) — the sharpen lands on
-  that mechanism, and "inert but nothing improvable" with no
-  mechanism named is a basis that collapses under one question
-  (Grounding) — then sharpen the evidence there or precipitate to
-  a hook.
+  loaded-but-inert (read, didn't fire). Only a gap can justify new
+  text (Edit discipline, Admission); unloaded → fix the loading;
+  inert → a mechanism, or nothing. More words on a rule that was read
+  and did not fire are the growth this corpus kept producing: most
+  logged corrections were already covered by a rule.
 - **Density test:** every sentence must change behavior — if
   deleting it changes nothing, it goes.
 - **Scope precedes default:** a qualifier lands at or before the
@@ -177,10 +174,10 @@ conclusions always take a carrier (two exits).
 
 ## Edit discipline
 
-- **Generalize upward before appending.** When an incident reveals a
-  rule under-fired, first widen or restate the existing rule at the
-  principle level — enumerated triggers always have gaps. Append an
-  instance only when the general form demonstrably under-fires.
+- **Generalize upward before appending.** When a second
+  occurrence falls just outside an existing rule, widen that rule at
+  the principle level, in the space it already has — enumerated
+  triggers always have gaps. An instance is never appended to it.
   Upward includes ACROSS DOMAINS: every mint or revision runs the
   abstraction probe (composition rule, ethic/lens test) as a standing
   drafting step, not only at borderline disputes — draft the
@@ -213,22 +210,21 @@ conclusions always take a carrier (two exits).
   that skipped the check is visible in its own record rather than at
   the next incident.
 - **Amendment over addition:** revise in place > merge > extend >
-  add new. Also an EVIDENCE rule, not only a preference order
-  (operator decision): a sharpen inherits the base rule's earned
-  standing and grounding — the seat is already paid for — while a NEW
-  entry needs its own named grounding observation and does not land
-  without one; ONE observation suffices for either. NO mint waits on
-  firing counts: the fire-rate review is retirement machinery, never
-  an admission gate (build-first, below), truth-LEVEL is decided by
-  the abstraction probe, not by cross-project firing statistics — the
-  posture is mint-and-tune-in-operation, never wait-for-recurrence.
-  The tell that a mint is really a sharpen: the failure triages as
-  loaded-but-inert, not as a gap (composition rule, failure triage).
-  A mint question is settled when it arises — minted, or declined
-  on grounds already in hand: a duplicate home, no incident, or the
-  wrong truth level. A decline names which of the three it stands
-  on; one that defers to a future review or "see if it recurs"
-  books nothing and decides nothing.
+  add new. The tell that a candidate is not new: the failure triages
+  as loaded-but-inert, not as a gap (composition rule, failure
+  triage).
+- **Admission (operator decision): the second occurrence, and a line
+  it replaces.** A new rule enters when its failure class has
+  happened TWICE, both occurrences named, and it names the live text
+  it replaces. The first occurrence goes to the course-correction
+  carrier, whose line carries the class so that the second is
+  recognised; nothing else is written for it. EXCEPTION: harm that is
+  irreversible or leaves the operator's sphere is admitted at its
+  first occurrence. Outside the rule, at any time: cutting or
+  shortening, correcting a fact or a binding that is wrong, and
+  recording an operator decision. A candidate is settled when it
+  arises: admitted, or declined on its ground — already covered, one
+  occurrence, or the wrong truth level.
 - **Neighbor-collision check:** every mint or amendment — vetted or
   build-first — reads its home section's neighbors and tests for
   contradiction on a concrete case, and puts the touched entry's OWN
@@ -364,9 +360,9 @@ conclusions always take a carrier (two exits).
   consolidation-timing rule, which governs compression, stretched
   over an extraction, which build-first governs — one operator
   question apart.
-- **Build-first (operator decision):** a well-formed rule candidate
-  is minted DIRECTLY — operator GO, or the GO of a judgment desk
-  holding a standing operator delegation whose scope covers the
+- **Build-first (operator decision):** an ADMITTED rule (Admission,
+  above) is written DIRECTLY — operator GO, or the GO of a judgment
+  desk holding a standing operator delegation whose scope covers the
   corpus work, that delegation's line QUOTED in the same journal line
   so the authority is checkable where the mint is recorded — and such
   a delegation counts only where the operator stated it first-hand in
@@ -387,19 +383,19 @@ conclusions always take a carrier (two exits).
   also names durability class where not timeless — a clause bound to
   current tool behavior carries its retirement trigger — and the
   reach slot (Generalize upward).
-- **Growth is review-judged, never mint-blocked (operator
-  decision):** additions land when they are justified; the check on
-  cumulative load is the review regime, not a commit gate. Every
+- **Growth is blocked at the edit (operator decision).** An addition
+  pays with the text it replaces (Admission), so the always-loaded
+  total does not rise through ordinary edits; only the harm exception
+  may raise it, and its journal line says by how much. Every
   fire-rate review RECORDS the measured always-loaded total (word
   count over the root plus enabled imports) in its journal entry
-  beside the tripwire reading, so growth is a measured trend with a
-  per-review keep-or-displace verdict over the delta — not a felt
-  one. The total is recorded in its OPERATING rendering too, because
-  a word count understates what the corpus costs by two multipliers
-  nobody carries in their head: it is re-read on EVERY call of EVERY
-  lane, so its bill is the total times calls times lanes, not the
-  total once. The review measures its own terms rather than carrying
-  a ratio — an instrument reading real transcripts reports them, and
+  beside the tripwire reading, so a rise is measured, not felt. The
+  total is recorded in its OPERATING rendering too, because a word
+  count understates what the corpus costs by two multipliers nobody
+  carries in their head: it is re-read on EVERY call of EVERY lane,
+  so its bill is the total times calls times lanes, not the total
+  once. The review measures its own terms rather than carrying a
+  ratio — an instrument reading real transcripts reports them, and
   the same run gives the crossover above which splitting a read-only
   fan-out is cheaper than one long lane. A site carrying such an
   instrument names it in its overlay with the terms it measures; a
@@ -500,15 +496,14 @@ conclusions always take a carrier (two exits).
   through the RECURRENCE DETECTOR (the course-correction carrier),
   whose line names the class. The act: locate the archived text at
   the pin, re-render it to the live corpus's form (minimal rule,
-  incident in the journal), and mint it build-first with a journal
+  incident in the journal), and land it with a journal
   line citing the recurrence. Failure triage still runs first: a
   recurrence the live text already covers is a sharpen, never a
   re-admission. A rule's archived standing is no grounding of its
   own — only the recurrence grounds it, and no recurrence, no
-  return. The recurrence IS the incident build-first admits on, so
-  this is not the wait-for-recurrence posture admission refuses
-  (Amendment over addition): a new rule still needs one incident,
-  an archived one needs its class to recur. A site names its
+  return. That recurrence is the second occurrence Admission asks
+  for, the first being the one the archived rule came from; what it
+  replaces is named as for any rule. A site names its
   archive pin and its detector in its overlay.
 - **Ablation — what a durability class means, and the grain at
   which it can be measured at all.** The review's instrument is
@@ -528,8 +523,8 @@ conclusions always take a carrier (two exits).
   it — a module toggles only when every member's grade permits it: an
   entry guarding a silent failure (attribution trailers, booking and
   carrier rules) blocks its whole module — quiet weeks cannot grade
-  it — while an entry whose absence is loud (route line, gauge line,
-  closing harvest) permits a tuning interval. Module classes
+  it — while an entry whose absence is loud (a line a reply must
+  carry, a closing harvest) permits a tuning interval. Module classes
   (composition rule, durability classes) are the defaults, and a
   mixed module takes its strictest member's rule: ethics dominate and
   bindings are never ablation subjects, so a module carrying either
