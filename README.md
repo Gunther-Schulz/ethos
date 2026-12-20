@@ -1,5 +1,10 @@
 # ethos
 
+> **Archived 2026-12-20.** These modules moved back into the author's
+> private dotfiles; this repo is kept read-only as it stood. Nobody
+> installed it as a plugin, and keeping the rules in a second repo cost
+> more than it gave.
+
 The always-loaded work-ethics corpus for Claude Code sessions.
 
 Most Claude Code guidance tells the model *what* to build. ethos is
