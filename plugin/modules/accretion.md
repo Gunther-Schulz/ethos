@@ -22,8 +22,7 @@
   CLAUDE.md). `dev-notes/*-OBSERVATIONS.md`: instrument lessons,
   kept in the owning instrument's repo, four slots per entry
   (incident + basis, class, pre-formulated fix, consumer + drain
-  seam). `READINESS.json`: tier exclusions.
-  `.claude/required-reading.json`: the reading roster. Everything
+  seam). `READINESS.json`: tier exclusions. Everything
   persisted names its consumer at write time and sits on that
   consumer's read path. Every persisted artifact is ENGLISH
   (operator decision); exceptions are decided per string — quoted
