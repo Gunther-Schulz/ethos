@@ -70,9 +70,7 @@
   wider or less reversible than the entry asked for.
   Capture-dominated growth — booked far outrunning terminal
   closures, rough tripwire 3:1 over a +30%-line stretch — owes a
-  retirement pass before new bookings. Where a
-  repo declares the lifecycle plugin (`.claude/lifecycle.json`),
-  its tool enforces these rules; elsewhere the ethic is the rule
+  retirement pass before new bookings. The ethic is the rule
   (JOURNAL, backlog doctrine, 2026-08-26).
 - Operator verbs are made decisions, never ask-backs: "backlog
   it" → a decision-complete entry, no code; "park it" → an entry
