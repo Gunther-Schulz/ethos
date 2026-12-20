@@ -128,7 +128,7 @@ it cannot check for you:
 
 ## Where this fits in the stack
 
-**Core** (the daily working style): ethos + [lifecycle](https://github.com/Gunther-Schulz/lifecycle) (work-item tracking) + [dispatch-guards](https://github.com/Gunther-Schulz/dispatch-guards) (subagent dispatch discipline).
+**Core** (the daily working style): ethos + [dispatch-guards](https://github.com/Gunther-Schulz/dispatch-guards) (subagent dispatch discipline).
 
 **Optional** (pick what fits your work): [statiker](https://github.com/Gunther-Schulz/statiker) (certified development runs), [skill-craft](https://github.com/Gunther-Schulz/skill-craft) (designing and reviewing skills), [claude-worktime](https://github.com/Gunther-Schulz/claude-worktime) (time tracking).
 
